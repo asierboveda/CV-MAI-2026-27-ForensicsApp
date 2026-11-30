@@ -34,6 +34,7 @@ from .bow_retrieval import BoWRetrievalTool
 from .cnn import CNNClassifyTool, FeatureProjectionTool
 from .yolo import YOLODetectionTool
 from .clip import CLIPZeroShotTool, CLIPTextSearchTool
+from .unet import UNetSegmentationTool
 
 
 def build_tool_registry() -> ToolRegistry:
@@ -78,6 +79,7 @@ def build_tool_registry() -> ToolRegistry:
             # Set 10 — CLIP
             CLIPZeroShotTool(),
             CLIPTextSearchTool(),
+            UNetSegmentationTool(),
         ]
     )
 
